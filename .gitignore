@@ -1,0 +1,13 @@
+# Arquivos de editor e sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dumps e backups locais
+*.dump
+*.bak
+*.sql.gz
+
+# Logs
+*.log
