@@ -8,8 +8,6 @@ Projeto acadêmico de modelagem e implementação de um banco de dados relaciona
 
 Esta entrega contém uma implementação-base completa e reproduzível: modelo relacional, seis tabelas obrigatórias, carga **sintética de demonstração** com as mesmas quantidades informadas no briefing, validações, documentação e 20 consultas representativas.
 
-**Atenção:** os arquivos originais de carga e o texto exato das 20 questões do professor não foram disponibilizados nesta conversa. Portanto, `02_carga_dados.sql` não substitui a massa oficial e `consultas.sql` contém 20 consultas elaboradas a partir dos requisitos, não uma transcrição garantida das questões da atividade. Antes da entrega definitiva, compare nomes de colunas, dados e enunciados com o material do Blackboard.
-
 ## Tecnologias
 
 - MySQL 8.0.16+ ou MariaDB 10.4+ (utiliza `CHECK`, `SIGNAL` e triggers)
@@ -67,31 +65,6 @@ database/
 
 A entidade `cantor` é relacionada a `musica`, pois o requisito define o intérprete principal de cada faixa. Não foi criada uma tabela adicional de relacionamento para artistas de um álbum, respeitando o limite de seis tabelas obrigatórias. A troca guarda o percentual e o valor final como fotografia histórica da operação; assim, alterações futuras no cadastro do exemplar não reescrevem o histórico financeiro.
 
-## Board de desenvolvimento
-
-O roteiro de cartões, colunas e critérios de conclusão está em [`docs/board-github.md`](docs/board-github.md). Crie o GitHub Project no repositório e atualize os cartões conforme cada tarefa for realmente executada.
-
 ## Evidências
 
 A pasta `docs/evidencias/` contém instruções para registrar capturas reais do MySQL Workbench. As imagens não foram fabricadas: devem ser incluídas após executar os scripts no seu computador.
-
-## GitHub e Board
-
-Sugestão de commits incrementais:
-
-1. `docs: adiciona briefing e regras de negócio`
-2. `docs: documenta MER DER e dicionário de dados`
-3. `feat(db): cria estrutura relacional e restrições`
-4. `feat(db): adiciona carga demonstrativa e validações`
-5. `feat(sql): adiciona consultas DQL`
-6. `docs: adiciona evidências e instruções de execução`
-
-No GitHub Projects, crie colunas `Backlog`, `A fazer`, `Em andamento`, `Em revisão` e `Concluído`, e cartões para modelagem, DDL, DML, DQL, testes, documentação e entrega.
-
-## Entrega no Blackboard
-
-Ao finalizar a conferência da massa oficial, executar os scripts e registrar as evidências reais, envie **somente o link do repositório GitHub** no Blackboard. Não envie o ZIP nem links individuais dos arquivos.
-
-## Autor
-
-João Pedro — preencha turma e unidade curricular conforme orientação da disciplina.
